@@ -50,7 +50,7 @@
       const rev = e.target.value === 'Revendedor';
       $('#avisoRev').hidden = !rev; $('#campos').hidden = rev; erro.textContent = '';
     });
-    f.addEventListener('submit', e => {
+    f.addEventListener('submit', async e => {
       e.preventDefault();
       const v = n => ((f.elements[n] && f.elements[n].value) || '').trim();
       const perfil = (f.querySelector('input[name=perfil]:checked') || {}).value || '';
@@ -63,10 +63,22 @@
       if (falta) { erro.textContent = falta; return; }
       if (perfil === 'Revendedor') return;
       const dados = { Nome: v('nome'), Empresa: v('empresa'), Perfil: perfil, Segmento: v('nicho'), WhatsApp: v('zap'), Faturamento: v('fat') || 'não informado', Pagina: location.pathname };
+      const botao = f.querySelector('button[type=submit]');
+      if (botao) { botao.disabled = true; botao.dataset.txt = botao.dataset.txt || botao.textContent; botao.textContent = 'Enviando...'; }
+      erro.textContent = '';
+      let enviado = false;
       try {
-        fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify(Object.assign({ access_key: '097a5f18-19eb-4f9d-85a1-fee905ed2405', subject: 'Novo lead pelo site MR: ' + dados.Empresa, from_name: 'Site MR Assessoria', Aceite_LGPD: 'Sim', botcheck: '' }, dados)) }).catch(() => {});
-      } catch (err) {}
+        const resp = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(Object.assign({ access_key: '097a5f18-19eb-4f9d-85a1-fee905ed2405', subject: 'Novo lead pelo site MR: ' + dados.Empresa, from_name: 'Site MR Assessoria', Aceite_LGPD: 'Sim', botcheck: '' }, dados)) });
+        const json = await resp.json().catch(() => ({}));
+        enviado = resp.ok && json.success !== false;
+      } catch (err) { enviado = false; }
+      if (botao) { botao.disabled = false; botao.textContent = botao.dataset.txt; }
+      if (!enviado) {
+        erro.innerHTML = 'Não conseguimos enviar agora. <a href="https://wa.me/' + FONE + '?text=' + encodeURIComponent('Olá! Quero o diagnóstico gratuito da MR. Empresa: ' + dados.Empresa) + '" target="_blank" rel="noopener">Fale com a gente no WhatsApp</a> ou tente de novo.';
+        return;
+      }
+      /* Conversao so depois que o envio foi confirmado */
       try {
         if (window.fbq) window.fbq('track', 'Lead');
         if (window.gtag) { window.gtag('event', 'generate_lead', { method: 'formulario_site' }); window.gtag('event', 'conversion', { 'send_to': 'AW-18627342293/M451CJX0vMkdENXfmrJF', 'value': 1.0, 'currency': 'BRL' }); }

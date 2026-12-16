@@ -152,11 +152,61 @@ PAGINAS = {
 }
 
 
+ORG_ID = f'{DOMINIO}/#organizacao'
+ORGANIZACAO = {
+    '@type': ['Organization', 'ProfessionalService'],
+    '@id': ORG_ID,
+    'name': 'MR Assessoria para E-commerce',
+    'alternateName': 'MR Assessoria',
+    'url': f'{DOMINIO}/',
+    'logo': f'{DOMINIO}/assets/logo-mr.webp',
+    'image': f'{DOMINIO}/og-image.jpg',
+    'description': 'Assessoria de marketplaces só para fabricantes e importadores. A MR executa toda a operação na Shopee, Mercado Livre e TikTok Shop: cadastro, anúncios, SEO, tráfego pago, chat e atendimento 24h. A empresa cuida só do estoque e da expedição.',
+    'slogan': 'Nós executamos, você cresce.',
+    'telephone': '+55 47 99212-5279',
+    'taxID': '70.064.250/0001-70',
+    'address': {'@type': 'PostalAddress', 'addressLocality': 'Rio do Sul', 'addressRegion': 'SC', 'addressCountry': 'BR'},
+    'areaServed': {'@type': 'Country', 'name': 'Brasil'},
+    'founder': [{'@type': 'Person', 'name': 'Rafael', 'jobTitle': 'Sócio, comercial e estratégia'},
+                {'@type': 'Person', 'name': 'Matheus', 'jobTitle': 'Sócio, operação'}],
+    'knowsAbout': ['Shopee', 'Mercado Livre', 'TikTok Shop', 'Amazon', 'Magalu', 'Kwai Shop', 'SEO para marketplaces',
+                   'Tráfego pago em marketplaces', 'Precificação para marketplaces', 'Venda direta da indústria ao consumidor'],
+    'sameAs': ['https://www.instagram.com/mrassessoriaparaecommerce/'],
+    'contactPoint': {'@type': 'ContactPoint', 'telephone': '+55 47 99212-5279', 'contactType': 'sales',
+                     'availableLanguage': 'Portuguese', 'areaServed': 'BR'},
+    'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': 'Serviços da MR', 'itemListElement': [
+        {'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': n}} for n in
+        ['Estruturação e decoração da loja', 'Cadastro e lançamento de produtos', 'Otimização de anúncios',
+         'SEO para marketplaces', 'Gestão de tráfego pago', 'Chat e atendimento 24h',
+         'Precificação para o lucro', 'Rotinas diárias de melhoria', 'Fechamento mensal']]},
+}
+TIPO_PAGINA = {'index': 'WebPage', 'servicos': 'WebPage', 'resultados': 'WebPage', 'sobre': 'AboutPage', 'diagnostico': 'ContactPage'}
+NOME_PAGINA = {'servicos': 'Serviços', 'resultados': 'Resultados', 'sobre': 'Quem somos', 'diagnostico': 'Diagnóstico gratuito'}
+
+
+def schema_pagina(nome, m, corpo):
+    grafo = [ORGANIZACAO,
+             {'@type': 'WebSite', '@id': f'{DOMINIO}/#site', 'url': f'{DOMINIO}/', 'name': 'MR Assessoria',
+              'inLanguage': 'pt-BR', 'publisher': {'@id': ORG_ID}},
+             {'@type': TIPO_PAGINA.get(nome, 'WebPage'), '@id': m['url'] + '#pagina', 'url': m['url'], 'name': m['titulo'],
+              'description': m['desc'], 'inLanguage': 'pt-BR', 'isPartOf': {'@id': f'{DOMINIO}/#site'}, 'about': {'@id': ORG_ID}}]
+    if nome != 'index':
+        grafo.append({'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Início', 'item': f'{DOMINIO}/'},
+            {'@type': 'ListItem', 'position': 2, 'name': NOME_PAGINA.get(nome, nome), 'item': m['url']}]})
+    perguntas = re.findall(r'<details><summary>(.*?)</summary><p>(.*?)</p></details>', corpo, flags=re.S)
+    if perguntas:
+        limpa = lambda s: html.unescape(re.sub(r'<[^>]+>', '', s)).strip()
+        grafo.append({'@type': 'FAQPage', '@id': m['url'] + '#perguntas', 'mainEntity': [
+            {'@type': 'Question', 'name': limpa(q), 'acceptedAnswer': {'@type': 'Answer', 'text': limpa(a)}} for q, a in perguntas]})
+    return f'<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": grafo}, ensure_ascii=False)}</script>'
+
+
 def gerar_paginas():
     for nome, m in PAGINAS.items():
         corpo = open(os.path.join(FONTE, 'paginas', nome + '.html'), encoding='utf-8').read()
         corpo = corpo.replace('{{FORM}}', formulario()).replace('{{ZAP}}', ZAP).replace('{{ICO_ZAP}}', ICO_ZAP)
-        doc = head(m['titulo'], m['desc'], m['url']) + topo(nome + '.html') + '<main>\n' + corpo + '\n</main>\n' + rodape(alvo_fixa=m.get('fixa'))
+        doc = head(m['titulo'], m['desc'], m['url'], extra=schema_pagina(nome, m, corpo)) + topo(nome + '.html') + '<main>\n' + corpo + '\n</main>\n' + rodape(alvo_fixa=m.get('fixa'))
         open(os.path.join(RAIZ, nome + '.html'), 'w', encoding='utf-8').write(doc)
 
 
