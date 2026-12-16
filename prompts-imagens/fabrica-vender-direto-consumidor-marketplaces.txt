@@ -1,0 +1,18 @@
+ARTIGO: Por que cada vez mais fábricas vendem direto ao consumidor nos marketplaces
+PÁGINA: blog/fabrica-vender-direto-consumidor-marketplaces.html
+
+CAPA
+A capa já foi gerada automaticamente (blog/img/fabrica-vender-direto-consumidor-marketplaces.webp).
+Quer deixar ainda mais forte com imagem do ChatGPT? Gere a imagem abaixo, salve como
+_fonte/capas-ia/fabrica-vender-direto-consumidor-marketplaces.png e me avise (ou espere a próxima rodada diária): a capa é refeita
+com a sua imagem no lado direito, mantendo título, destaque e logo da MR.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): uma fábrica moderna em miniatura enviando caixas por uma seta dourada direto até uma casa, renderização 3D, alto contraste, sem texto legível, sem logotipos.
+
+IMAGENS INTERNAS (opcionais)
+1. Foto realista e premium: interior de uma fábrica moderna com caixas de produtos sendo preparadas para envio individual, etiquetas de envio, esteira ao fundo, iluminação quente, detalhes em dourado. Sem logotipos. Formato 16:9.
+
+2. Ilustração 3D em fundo preto: uma seta dourada saindo de um prédio de fábrica direto até uma casa, pulando ícones de distribuidor e loja que ficam apagados ao lado. Estilo minimalista premium, sem texto. Formato 16:9.
+
+3. Foto realista: dono de fábrica sorrindo ao ver o painel de vendas no notebook, com pilhas de pedidos embalados ao lado. Ambiente de escritório dentro do galpão. Sem logotipos. Formato 4:3.

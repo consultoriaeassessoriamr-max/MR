@@ -1,0 +1,20 @@
+SITE MR ASSESSORIA - COMO FUNCIONA ESTA PASTA
+
+O que vai para a Hostinger (public_html):
+  index.html, servicos.html, resultados.html, sobre.html, diagnostico.html,
+  privacidade.html, termos.html, estilo.css, app.js, favicon.png,
+  apple-touch-icon.png, og-image.jpg, robots.txt, sitemap.xml,
+  pasta assets/ e pasta blog/
+
+O que NAO vai para a Hostinger:
+  pasta _fonte/ (é a "cozinha" do site: gerador, artigos em JSON, fontes)
+  pasta prompts-imagens/
+  arquivo SUBIR-HOJE.txt
+
+Blog diário:
+  Todo dia o Claude pesquisa, escreve o artigo, gera a capa e atualiza esta pasta.
+  Depois é só abrir o SUBIR-HOJE.txt e subir na Hostinger o que ele pedir
+  (normalmente a pasta blog/ inteira e o sitemap.xml, substituindo os antigos).
+
+Para refazer todas as páginas à mão (opcional, precisa de Python):
+  python _fonte/gerar.py

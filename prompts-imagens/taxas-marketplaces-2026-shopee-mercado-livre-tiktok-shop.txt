@@ -1,0 +1,18 @@
+ARTIGO: Taxas dos marketplaces em 2026: quanto Shopee, Mercado Livre e TikTok Shop cobram por venda
+PÁGINA: blog/taxas-marketplaces-2026-shopee-mercado-livre-tiktok-shop.html
+
+CAPA
+A capa já foi gerada automaticamente (blog/img/taxas-marketplaces-2026-shopee-mercado-livre-tiktok-shop.webp).
+Quer deixar ainda mais forte com imagem do ChatGPT? Gere a imagem abaixo, salve como
+_fonte/capas-ia/taxas-marketplaces-2026-shopee-mercado-livre-tiktok-shop.png e me avise (ou espere a próxima rodada diária): a capa é refeita
+com a sua imagem no lado direito, mantendo título, destaque e logo da MR.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): três etiquetas de preço douradas com símbolos de porcentagem flutuando sobre pilhas de moedas, renderização 3D moderna, alto contraste, sem texto legível, sem logotipos.
+
+IMAGENS INTERNAS (opcionais)
+1. Ilustração 3D moderna, fundo preto com detalhes dourados (#F2B705): três vitrines de lojas online lado a lado, cada uma com uma etiqueta de preço e um selo de porcentagem flutuando acima, representando comissões de marketplaces. Estilo premium, iluminação suave, sem logotipos de marcas reais, sem texto. Formato 16:9.
+
+2. Foto realista de um empresário de fábrica revisando uma planilha de precificação num notebook, em escritório ao lado do galpão com caixas ao fundo, luz natural, tons neutros com detalhe dourado. Sem logotipos. Formato 16:9.
+
+3. Infográfico limpo em fundo branco com acentos preto e dourado: uma etiqueta de produto de R$ 89,90 se dividindo em blocos (comissão, tarifa fixa, imposto, frete, lucro). Design minimalista e profissional, sem textos longos. Formato 4:3.

@@ -1,0 +1,18 @@
+ARTIGO: TikTok Shop para fabricantes: o que os números de 2026 mostram e como entrar do jeito certo
+PÁGINA: blog/tiktok-shop-para-fabricantes-2026.html
+
+CAPA
+A capa já foi gerada automaticamente (blog/img/tiktok-shop-para-fabricantes-2026.webp).
+Quer deixar ainda mais forte com imagem do ChatGPT? Gere a imagem abaixo, salve como
+_fonte/capas-ia/tiktok-shop-para-fabricantes-2026.png e me avise (ou espere a próxima rodada diária): a capa é refeita
+com a sua imagem no lado direito, mantendo título, destaque e logo da MR.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): smartphone vertical mostrando um vídeo de produto com sacolas de compra e corações saindo da tela, caixas de fábrica ao fundo, renderização 3D moderna, sem texto legível, sem logotipos de apps reais.
+
+IMAGENS INTERNAS (opcionais)
+1. Foto realista: smartphone em um tripé gravando um vídeo de demonstração de um produto de utilidade doméstica sobre uma bancada, com o galpão de uma fábrica desfocado ao fundo, luz de ring light, tons preto e dourado. Sem logotipos nem interface de apps reais. Formato 16:9.
+
+2. Ilustração 3D premium em fundo preto: um celular vertical com corações e sacolas de compra saindo da tela, caixas de produto empilhadas ao lado, detalhes dourados (#F2B705). Sem logotipos, sem texto. Formato 16:9.
+
+3. Foto realista de uma pessoa fazendo uma live de vendas mostrando um produto para a câmera do celular, em ambiente de estoque organizado, iluminação profissional. Sem logotipos. Formato 4:3.

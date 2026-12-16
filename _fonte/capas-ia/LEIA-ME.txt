@@ -1,0 +1,1 @@
+Coloque aqui as imagens de capa geradas no ChatGPT, com o nome <slug>.png (veja prompts-imagens).
