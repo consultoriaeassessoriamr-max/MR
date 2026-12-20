@@ -1,0 +1,16 @@
+ARTIGO: Reputação no Mercado Livre: como a fábrica mantém o termômetro verde
+PÁGINA: blog/reputacao-mercado-livre-termometro-fabricantes.html
+
+CAPA
+A capa já foi gerada automaticamente (blog/img/reputacao-mercado-livre-termometro-fabricantes.webp).
+Para deixar a capa mais forte, gere a imagem do prompt da capa no ChatGPT e envie para o Claude, ou salve no GitHub como _fonte/capas-ia/reputacao-mercado-livre-termometro-fabricantes.png; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): termômetro de vidro estilizado em 3D, com escala em faixas de cor e o indicador subindo até o topo brilhando em dourado, ao lado de caixas de papelão lacradas prontas para envio e uma pequena medalha dourada, renderização 3D realista, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+IMAGENS INTERNAS (opcionais)
+1. Ilustração 3D em fundo preto com acentos dourados (#F2B705): quatro medidores circulares alinhados, com o último em destaque iluminado em dourado e os ponteiros na faixa ideal, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+
+2. Ilustração 3D em fundo preto com luz dourada (#F2B705): esteira de expedição com caixas de papelão lacradas seguindo em fila até um relógio dourado, simbolizando envio no prazo, estilo minimalista premium, sem texto legível. Formato 16:9.
+
+3. Foto realista: equipe de expedição separando e embalando pedidos numa bancada dentro do galpão de uma fábrica, caixas organizadas em prateleiras ao fundo, iluminação quente com detalhes dourados. Sem logotipos e sem texto legível. Formato 4:3.
