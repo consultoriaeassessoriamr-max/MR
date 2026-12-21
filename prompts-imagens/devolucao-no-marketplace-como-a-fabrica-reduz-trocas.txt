@@ -1,0 +1,14 @@
+Título: Devolução no marketplace: como a fábrica reduz as trocas depois do Natal
+Página: https://mrassessoriaecommerce.com.br/blog/devolucao-no-marketplace-como-a-fabrica-reduz-trocas.html
+
+Para deixar a capa mais forte, gere a imagem do prompt da capa no ChatGPT e envie para o Claude, ou salve no GitHub como _fonte/capas-ia/devolucao-no-marketplace-como-a-fabrica-reduz-trocas.png; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): uma caixa de papelão genérica entreaberta com uma seta curva dourada em 3D indicando retorno, ao lado de um pequeno laço de presente dourado desfeito, sobre um pedestal escuro com reflexos, renderização 3D realista, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+IMAGENS INTERNAS:
+1. Ilustração 3D em fundo preto com acentos dourados (#F2B705): caixa de produto genérica percorrendo um caminho circular de setas douradas que sai de uma casa estilizada e volta para um pequeno galpão, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+
+2. Foto realista: bancada de expedição em uma fábrica com iluminação quente dourada sobre fundo escuro, mãos conferindo um produto doméstico genérico ao lado de uma caixa aberta e uma prancheta, foco raso, sem texto legível e sem logotipos. Formato 16:9.
+
+3. Ilustração 3D em fundo preto com luz dourada (#F2B705): caixa de papelão reforçada cortada ao meio mostrando proteção interna envolvendo um objeto de cerâmica genérico, estilo técnico premium, sem texto legível e sem logotipos. Formato 4:3.
