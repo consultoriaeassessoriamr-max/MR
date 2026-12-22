@@ -33,7 +33,7 @@ ILUS = {
   <rect x="140" y="80" width="140" height="18" rx="9" fill="#16171A"/><rect x="140" y="116" width="240" height="12" rx="6" fill="#D9DCE1"/><rect x="140" y="140" width="200" height="12" rx="6" fill="#D9DCE1"/>
   <rect x="140" y="182" width="240" height="1.5" fill="#E4E6EA"/><rect x="140" y="200" width="160" height="12" rx="6" fill="#D9DCE1"/><rect x="330" y="200" width="50" height="12" rx="6" fill="#16171A"/>
   <rect x="140" y="226" width="140" height="12" rx="6" fill="#D9DCE1"/><rect x="330" y="226" width="50" height="12" rx="6" fill="#16171A"/>
-  <rect x="140" y="264" width="240" height="70" rx="14" fill="#FFF4CF"/><text x="160" y="308" font-family="A" font-weight="900" font-size="30" fill="#7A5800">+ FRETE</text>
+  <rect x="140" y="264" width="240" height="70" rx="14" fill="#FFF4CF"/><text x="160" y="308" font-family="A" font-weight="900" font-size="30" fill="#7A5800">+ IMPOSTOS</text>
   <rect x="140" y="356" width="240" height="44" rx="12" fill="#16171A"/><text x="160" y="386" font-family="A" font-weight="800" font-size="22" fill="#FFD24A">TOTAL DA NOTA</text></g>
   <g filter="url(#s)"><circle cx="420" cy="400" r="78" fill="url(#o)"/><path d="M380 402l26 26 50-56" fill="none" stroke="#16171A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></g>''',
  'TikTok Shop': OURO + '''<g filter="url(#s)"><rect x="150" y="20" width="230" height="460" rx="40" fill="url(#v)" stroke="#3a3a42" stroke-width="3"/>

@@ -1,0 +1,14 @@
+Título: CBS 2027: o que muda para a fábrica que vende em marketplace
+Página: https://mrassessoriaecommerce.com.br/blog/cbs-2027-o-que-muda-fabrica-marketplace.html
+
+Para deixar a capa mais forte, gere a imagem do prompt da capa no ChatGPT e envie para o Claude, ou salve no GitHub como _fonte/capas-ia/cbs-2027-o-que-muda-fabrica-marketplace.png; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): uma calculadora preta elegante sobre uma pilha de notas fiscais genéricas em branco, com um calendário de mesa marcando a virada do ano e moedas douradas em 3D ao lado, sobre superfície escura com reflexos, renderização 3D realista, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+IMAGENS INTERNAS:
+1. Ilustração 3D em fundo preto com acentos dourados (#F2B705): duas engrenagens antigas e foscas se desligando enquanto uma engrenagem nova e dourada se encaixa no lugar, simbolizando a troca de tributos, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+
+2. Foto realista: escritório de uma fábrica à noite com iluminação quente dourada sobre fundo escuro, mãos revisando uma planilha impressa genérica ao lado de um notebook e uma calculadora, foco raso, sem texto legível e sem logotipos. Formato 16:9.
+
+3. Ilustração 3D em fundo preto com luz dourada (#F2B705): uma moeda dourada sendo dividida em duas partes por um feixe de luz sobre um terminal de pagamento genérico, representando o pagamento dividido do imposto, estilo técnico premium, sem texto legível e sem logotipos. Formato 4:3.
