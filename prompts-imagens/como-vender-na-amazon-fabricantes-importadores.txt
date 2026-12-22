@@ -1,0 +1,13 @@
+Título: Como vender na Amazon sendo fábrica: taxas, logística e passo a passo
+Página: https://mrassessoriaecommerce.com.br/blog/como-vender-na-amazon-fabricantes-importadores.html
+Link do Canva (imagem gerada): https://www.canva.com/M/MAHed1wNXjs
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/como-vender-na-amazon-fabricantes-importadores.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): uma caixa de papelão genérica e elegante saindo de uma linha de produção de fábrica e seguindo por uma esteira até prateleiras de um centro de distribuição moderno, com uma seta luminosa dourada em curva indicando o caminho, renderização 3D realista, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+Prompts das imagens internas:
+1. Ilustração 3D em fundo preto com acentos dourados (#F2B705): uma balança elegante equilibrando uma caixa de produto genérica de um lado e moedas douradas do outro, representando preço, comissão e margem, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista: corredor de um centro de distribuição moderno à noite, prateleiras altas com caixas de papelão genéricas, iluminação quente dourada contra fundo escuro, foco raso, sem texto legível e sem logotipos. Formato 16:9.
+3. Foto realista: mesa de escritório de uma fábrica com notebook mostrando um painel genérico desfocado, uma calculadora e uma embalagem de produto genérica, iluminação dourada suave sobre fundo escuro, sem texto legível e sem logotipos. Formato 4:3.
