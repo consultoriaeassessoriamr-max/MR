@@ -1,0 +1,17 @@
+ARTIGO: Loja Oficial Shopee: como a fábrica se torna oficial e quando vale a pena
+PÁGINA: blog/loja-oficial-shopee-como-se-tornar-fabricantes.html
+
+CAPA
+Imagem gerada no Canva (Open generated image): https://www.canva.com/M/MAHej4IwQGk
+O download automático foi bloqueado; a capa atual usa a arte padrão (blog/img/loja-oficial-shopee-como-se-tornar-fabricantes.webp).
+Para trocar a capa, salve a imagem como _fonte/capas-ia/loja-oficial-shopee-como-se-tornar-fabricantes.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): uma vitrine de loja elegante em miniatura, como um balcão iluminado, exibindo caixas de produtos genéricas sem marca, com um grande selo circular dourado de certificação sem texto flutuando à frente e um escudo dourado brilhante ao lado simbolizando originalidade, ao fundo uma esteira de fábrica desfocada, renderização 3D realista, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+IMAGENS INTERNAS (opcionais)
+1. Ilustração 3D em fundo preto com acentos dourados (#F2B705): um escudo dourado brilhante sobre uma caixa de produto genérica, com uma lupa dourada examinando uma etiqueta em branco, representando originalidade e comprovação de marca, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+
+2. Foto realista: mesa de escritório dentro de uma fábrica com uma pasta de documentos, um carimbo e uma caneta dourada ao lado de uma caixa de produto genérica, luz dourada suave sobre fundo escuro, sem texto legível e sem logotipos. Formato 4:3.
+
+3. Ilustração 3D em fundo preto com luz dourada (#F2B705): balança dourada equilibrando de um lado uma pilha de caixas devolvidas e do outro uma pilha de moedas, representando o custo da devolução contra o ganho em vendas, estilo minimalista premium, sem texto legível. Formato 16:9.
