@@ -1,0 +1,16 @@
+ARTIGO: Estoque parado depois do Natal: como a fábrica gira sem perder margem
+PÁGINA: blog/estoque-parado-como-girar-em-janeiro-marketplaces.html
+
+CAPA
+Imagem gerada no Canva (Open generated image): https://www.canva.com/M/MAHenJFYl30
+Para trocar a capa, salve a imagem como _fonte/capas-ia/estoque-parado-como-girar-em-janeiro-marketplaces.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): um corredor de galpão de fábrica com pilhas altas de caixas de papelão genéricas sem marca, paradas e levemente empoeiradas à esquerda, transformando-se à direita em caixas em movimento sobre uma esteira iluminada que leva a uma pilha de moedas douradas, uma ampulheta dourada em destaque no centro simbolizando o tempo do estoque parado, renderização 3D realista, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+IMAGENS INTERNAS (opcionais)
+1. Ilustração 3D em fundo preto com acentos dourados (#F2B705): uma ampulheta dourada sobre uma pilha de caixas de papelão sem marca, com moedas caindo no lugar da areia, representando o custo do estoque parado, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+
+2. Foto realista: responsável de fábrica conferindo prateleiras de um galpão organizado com um tablet na mão, caixas genéricas sem marca, luz dourada suave sobre fundo escuro, sem texto legível e sem logotipos. Formato 4:3.
+
+3. Ilustração 3D em fundo preto com luz dourada (#F2B705): cinco degraus dourados iluminados com caixas de produto genéricas descendo até uma esteira em movimento, representando as etapas para girar o estoque, estilo minimalista premium, sem texto legível. Formato 16:9.
