@@ -1,0 +1,15 @@
+ARTIGO: Mercado Livre Ads para fábricas: como calcular o ACOS sem perder margem
+PÁGINA: blog/mercado-livre-ads-fabricantes-acos-roas-margem.html
+
+CAPA
+Imagem gerada no Canva: https://www.canva.com/M/MAHepzJX3d8
+A capa atual é a padrão (blog/img/mercado-livre-ads-fabricantes-acos-roas-margem.webp), porque o download automático da imagem do Canva foi bloqueado.
+Para trocar a capa, salve a imagem como _fonte/capas-ia/mercado-livre-ads-fabricantes-acos-roas-margem.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): um megafone dourado em renderização 3D emergindo da tela de um notebook que mostra uma grade genérica e desfocada de produtos, com cursores dourados clicando e um pequeno gráfico de barras ascendente ao lado de uma balança dourada equilibrando moedas e caixas de papelão sem marca, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+IMAGENS INTERNAS (opcionais)
+1. Ilustração 3D em fundo preto com acentos dourados (#F2B705): uma balança dourada com moedas de um lado e um cursor de clique dourado do outro, em equilíbrio, representando o ACOS de equilíbrio, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista: dono de fábrica analisando um gráfico de desempenho genérico em um notebook sobre uma mesa de escritório ao lado de caixas de produto sem marca, luz dourada suave sobre fundo escuro, sem texto legível e sem logotipos. Formato 4:3.
+3. Ilustração 3D em fundo preto com luz dourada (#F2B705): três colunas de caixas genéricas de alturas diferentes, cada uma com um holofote dourado de intensidade distinta, representando campanhas separadas por margem, estilo minimalista premium, sem texto legível. Formato 16:9.
