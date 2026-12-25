@@ -1,0 +1,13 @@
+Título: Como calcular preço de venda do produto no marketplace: guia da fábrica
+Página: https://mrassessoriaecommerce.com.br/blog/como-calcular-preco-de-venda-do-produto-marketplace-fabricas.html
+Imagem do Canva (Open generated image): https://www.canva.com/M/MAHev-bwjcU
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/como-calcular-preco-de-venda-do-produto-marketplace-fabricas.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): renderização 3D de uma calculadora elegante dourada ao lado de uma etiqueta de preço em branco presa por um fio a uma caixa de papelão sem marca, com moedas douradas empilhadas em duas colunas de alturas diferentes, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+Prompts das imagens internas:
+1. Ilustração 3D em fundo preto com acentos dourados (#F2B705): balança dourada equilibrando de um lado uma caixa de papelão sem marca e do outro pequenas pilhas de moedas que representam comissão, imposto, anúncios e margem, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+2. Render 3D em fundo preto com luz dourada (#F2B705): escada de dois degraus com uma etiqueta de preço em branco no meio do salto entre eles e moedas douradas caindo do degrau mais alto, simbolizando a troca de faixa de taxa, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+3. Foto realista em fundo preto com luz dourada (#F2B705): mesa escura com o mesmo pote de cozinha genérico repetido em três pedestais de alturas diferentes, cada um com uma etiqueta de preço em branco, representando preço diferente por canal, sem texto legível e sem logotipos. Formato 1:1.
