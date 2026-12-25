@@ -1,0 +1,15 @@
+ARTIGO: O que mais vende na internet em 2027: categorias em alta para fábricas
+PÁGINA: blog/o-que-mais-vende-na-internet-2027-fabricas-importadores.html
+
+CAPA
+Imagem gerada no Canva: https://www.canva.com/M/MAHes8KpiZs
+A capa atual é a padrão (blog/img/o-que-mais-vende-na-internet-2027-fabricas-importadores.webp), porque o download automático da imagem do Canva foi bloqueado.
+Para trocar a capa, salve a imagem como _fonte/capas-ia/o-que-mais-vende-na-internet-2027-fabricas-importadores.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): renderização 3D de um smartphone deitado de onde sobem pequenas caixas de papelão sem marca, empilhadas em degraus que formam um gráfico de barras ascendente, com potes de cozinha, toalhas dobradas e frascos genéricos sobre as caixas, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+IMAGENS INTERNAS (opcionais)
+1. Ilustração 3D em fundo preto com acentos dourados (#F2B705): três pilhas de caixas de papelão sem marca de alturas crescentes, cada uma com um ícone genérico de categoria no topo (casa, beleza, moda), representando as categorias que mais crescem no e-commerce, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista em fundo preto com luz dourada (#F2B705): mão segurando um smartphone com uma grade desfocada de produtos genéricos na tela, lupa dourada sobre a tela simbolizando pesquisa de demanda, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+3. Render 3D em fundo preto com luz dourada (#F2B705): balança dourada com um único pote de cozinha de um lado e um kit com três potes iguais do outro, moedas douradas se acumulando do lado do kit, representando margem maior com kits, sem texto legível e sem logotipos. Formato 1:1.
