@@ -1,0 +1,13 @@
+Título: Peso cubado no marketplace: como a fábrica para de pagar frete por ar
+Página: https://mrassessoriaecommerce.com.br/blog/peso-cubado-marketplace-embalagem-fabricantes.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHey3TFoa4
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/peso-cubado-marketplace-embalagem-fabricantes.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): renderização 3D de uma caixa de papelão sem marca grande e quase vazia ao lado de uma caixa pequena e justa com o mesmo produto doméstico genérico dentro, uma fita métrica dourada envolvendo a caixa grande e uma balança digital escura sem números legíveis, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS DAS IMAGENS INTERNAS:
+1. Ilustração 3D em fundo preto com acentos dourados (#F2B705): caixa de papelão sem marca em vista explodida mostrando comprimento, largura e altura com setas douradas finas e um pequeno cubo dourado representando 1 kg ao lado, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista em fundo preto com luz dourada (#F2B705): bancada de expedição de fábrica com potes plásticos genéricos encaixados uns dentro dos outros entrando numa caixa justa, fita adesiva e fita métrica dourada sobre a mesa, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+3. Render 3D em fundo preto com luz dourada (#F2B705): duas pilhas de pacotes sobre uma esteira escura, uma com caixas grandes e folgadas e outra com caixas compactas ocupando metade do espaço, moedas douradas ao lado da pilha compacta, sem texto legível e sem logotipos. Formato 1:1.
