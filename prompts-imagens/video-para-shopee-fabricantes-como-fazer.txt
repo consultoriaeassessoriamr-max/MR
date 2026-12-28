@@ -1,0 +1,13 @@
+Título: Vídeo para Shopee: como a fábrica grava, publica e vende mais
+Página: https://mrassessoriaecommerce.com.br/blog/video-para-shopee-fabricantes-como-fazer.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHfB8ZCbgs
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/video-para-shopee-fabricantes-como-fazer.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): foto realista de um smartphone em pé num pequeno tripé sobre uma bancada escura de fábrica, a tela vertical mostrando um utensílio doméstico genérico sendo demonstrado, um anel de luz dourado ao fundo e caixas de produto sem marca desfocadas atrás, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS DAS IMAGENS INTERNAS:
+1. Foto realista em fundo preto com luz dourada (#F2B705): mãos demonstrando um organizador de cozinha genérico sobre uma bancada escura enquanto um celular em tripé grava na vertical, anel de luz dourado ao fundo, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+2. Render 3D em fundo preto com acentos dourados (#F2B705): quatro telas verticais de celular flutuando lado a lado, cada uma com uma etapa de vídeo de produto (gancho, demonstração, detalhe de perto, produto pronto) representadas por ícones simples dourados, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+3. Foto realista em fundo preto com luz dourada (#F2B705): canto de estoque de fábrica organizado como mini estúdio, com fundo neutro, tripé, anel de luz e prateleiras de caixas sem marca desfocadas, alto contraste, sem texto legível e sem logotipos. Formato 1:1.
