@@ -1,0 +1,13 @@
+Título: Catálogo Mercado Livre: como a fábrica ganha a disputa sem perder margem
+Página: https://mrassessoriaecommerce.com.br/blog/catalogo-mercado-livre-fabricantes-como-ganhar.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHfE43_q6s
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/catalogo-mercado-livre-fabricantes-como-ganhar.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de uma única vitrine iluminada em destaque no centro, com uma caixa de produto genérica sem marca sobre um pedestal dourado, e atrás dela várias caixas idênticas em fila, mais escuras e desfocadas, sugerindo vendedores disputando o mesmo produto, um feixe de luz dourada caindo só sobre a caixa da frente, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS DAS IMAGENS INTERNAS:
+1. Render 3D em fundo preto com acentos dourados (#F2B705): pódio minimalista com três degraus, uma caixa de produto genérica sem marca no degrau mais alto iluminada por luz dourada e caixas iguais nos degraus menores, estilo premium, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista em fundo preto com luz dourada (#F2B705): mesa escura de escritório de fábrica com calculadora, caderno de anotações e uma caixa de produto sem marca, luz dourada lateral destacando a calculadora, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+3. Render 3D em fundo preto com acentos dourados (#F2B705): balança dourada equilibrando de um lado uma pilha de caixas de produto e do outro uma pilha de moedas, simbolizando volume contra margem, estilo minimalista premium, sem texto legível e sem logotipos. Formato 1:1.
