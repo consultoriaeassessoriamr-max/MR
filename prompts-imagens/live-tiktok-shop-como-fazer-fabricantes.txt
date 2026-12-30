@@ -1,0 +1,13 @@
+Título: Live no TikTok Shop: como a fábrica faz, monta o roteiro e calcula a margem
+Página: https://mrassessoriaecommerce.com.br/blog/live-tiktok-shop-como-fazer-fabricantes.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHfK3yH4Rk
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/live-tiktok-shop-como-fazer-fabricantes.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de um smartphone em um tripé com anel de luz, a tela acesa mostrando uma transmissão ao vivo genérica com um ícone de sacola de compras, à frente uma mesa escura com caixas de produto genéricas sem marca e um utensílio doméstico em destaque, feixe de luz dourada sobre o celular, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS DAS IMAGENS INTERNAS:
+1. Foto realista em fundo preto com luz dourada (#F2B705): bancada escura dentro de um galpão de fábrica com um celular em tripé apontado para produtos domésticos genéricos sem marca organizados para demonstração, luz dourada lateral, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+2. Render 3D em fundo preto com acentos dourados (#F2B705): tela de celular estilizada com balões de comentários vazios e um ícone de sacola de compras subindo, partículas douradas, estilo minimalista premium, sem texto legível e sem logotipos. Formato 1:1.
+3. Render 3D em fundo preto com acentos dourados (#F2B705): calculadora dourada ao lado de duas caixas de produto genéricas unidas por uma fita, simbolizando kit e margem, luz de estúdio, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
