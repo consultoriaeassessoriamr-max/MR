@@ -1,0 +1,13 @@
+Título: Vender no Magalu sendo fábrica: taxas, logística e quando vale a pena
+Página: https://mrassessoriaecommerce.com.br/blog/vender-no-magalu-fabricantes-importadores.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHfK-k36BI
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/vender-no-magalu-fabricantes-importadores.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de uma grande sacola de compras genérica sem marca aberta no centro, com caixas de produto de fábrica saindo dela e subindo em direção a uma esteira de distribuição iluminada, ao fundo um galpão logístico desfocado, feixe de luz dourada sobre a sacola, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS DAS IMAGENS INTERNAS:
+1. Render 3D em fundo preto com acentos dourados (#F2B705): três caminhos de luz dourada saindo de uma caixa de produto genérica sem marca em direção a três vitrines estilizadas, simbolizando a escolha entre canais de venda, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista em fundo preto com luz dourada (#F2B705): pilha de toalhas dobradas ao lado de uma calculadora e de uma etiqueta de preço em branco, luz dourada lateral, alto contraste, sem texto legível e sem logotipos. Formato 1:1.
+3. Render 3D em fundo preto com acentos dourados (#F2B705): pequeno caminhão de entregas genérico sem marca saindo de um galpão iluminado em direção a um mapa estilizado com pontos dourados, estilo premium, sem texto legível e sem logotipos. Formato 16:9.

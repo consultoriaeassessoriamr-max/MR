@@ -1,0 +1,13 @@
+Título: Integrador de marketplace: como a fábrica para de vender sem estoque
+Página: https://mrassessoriaecommerce.com.br/blog/integrador-de-marketplace-estoque-erp-fabricantes.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHfK0mk44A
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/integrador-de-marketplace-estoque-erp-fabricantes.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de um armazém de fábrica escuro com prateleiras de caixas genéricas sem marca, no centro um núcleo dourado brilhante de onde saem linhas de luz dourada conectando três vitrines de loja estilizadas sem logotipo, sugerindo um estoque único sincronizado com vários canais de venda, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS DAS IMAGENS INTERNAS:
+1. Render 3D em fundo preto com acentos dourados (#F2B705): caixa de produto genérica sem marca no centro com três setas de luz dourada saindo para três telas de celular estilizadas, representando estoque sincronizado, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista em fundo preto com luz dourada (#F2B705): bancada de expedição de fábrica com caixas fechadas, leitor de código de barras e pilha de etiquetas em branco, luz dourada lateral, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+3. Render 3D em fundo preto com acentos dourados (#F2B705): engrenagens douradas encaixadas ligando uma prateleira de estoque a uma vitrine de loja estilizada, simbolizando ERP e integração, estilo premium, sem texto legível e sem logotipos. Formato 1:1.

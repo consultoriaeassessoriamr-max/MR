@@ -1,0 +1,13 @@
+Título: ICMS DIFAL no marketplace: quem paga, como calcular e o que muda até 2033
+Página: https://mrassessoriaecommerce.com.br/blog/icms-difal-vendas-interestaduais-marketplace-fabricas.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHfK22QSGU
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/icms-difal-vendas-interestaduais-marketplace-fabricas.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de um mapa estilizado do Brasil em relevo escuro, com caixas de produto genéricas sem marca viajando por linhas douradas iluminadas entre dois estados, e pequenas moedas douradas se dividindo ao longo do caminho, simbolizando o imposto repartido entre origem e destino, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS DAS IMAGENS INTERNAS:
+1. Render 3D em fundo preto com acentos dourados (#F2B705): duas pilhas de moedas douradas de alturas diferentes sobre um mapa escuro, ligadas por uma linha dourada com uma caixa de produto genérica sem marca no meio, simbolizando a divisão do imposto entre estados, estilo premium, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista em fundo preto com luz dourada (#F2B705): mesa escura de escritório de fábrica com notas fiscais genéricas sem texto legível, calculadora e uma caixa de produto sem marca, luz dourada lateral, alto contraste, sem logotipos. Formato 16:9.
+3. Render 3D em fundo preto com acentos dourados (#F2B705): linha do tempo minimalista com cinco blocos dourados que diminuem de altura da esquerda para a direita até desaparecer, simbolizando a redução gradual do imposto até 2033, sem texto legível e sem logotipos. Formato 1:1.

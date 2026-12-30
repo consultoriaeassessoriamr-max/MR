@@ -1,0 +1,13 @@
+Título: Kwai Shop para fabricantes: como funciona, quanto custa e se vale a pena
+Página: https://mrassessoriaecommerce.com.br/blog/kwai-shop-para-fabricantes-importadores-vale-a-pena.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHfK_ozgyk
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/kwai-shop-para-fabricantes-importadores-vale-a-pena.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de um smartphone em pé exibindo um vídeo curto genérico com um botão de sacola de compras flutuando à frente da tela, ao redor caixas de produto genéricas sem marca, uma ferramenta manual e um utensílio de cozinha saindo da tela como se o vídeo virasse compra, feixe de luz dourada vindo de cima, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS DAS IMAGENS INTERNAS:
+1. Render 3D em fundo preto com acentos dourados (#F2B705): gráfico de barras dourado subindo formado por pequenas caixas de produto genéricas sem marca empilhadas, com um celular ao fundo, estilo minimalista premium, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista em fundo preto com luz dourada (#F2B705): mão segurando um celular que grava uma ferramenta manual em uso sobre uma bancada escura de oficina, luz dourada lateral, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+3. Render 3D em fundo preto com acentos dourados (#F2B705): dois celulares lado a lado sobre pedestais, um mais alto que o outro, cada um com um ícone genérico de sacola de compras, simbolizando a comparação entre dois canais de vídeo, sem texto legível e sem logotipos. Formato 1:1.

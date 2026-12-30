@@ -1,0 +1,13 @@
+Título: Central de promoções Mercado Livre: como a fábrica entra sem perder margem
+Página: https://mrassessoriaecommerce.com.br/blog/central-de-promocoes-mercado-livre-fabricantes.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHfKzrNrR4
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/central-de-promocoes-mercado-livre-fabricantes.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de uma etiqueta de preço dourada em destaque cortada em duas partes, uma maior e outra menor, sobre uma caixa de produto genérica sem marca, com um calendário minimalista escuro ao fundo e um símbolo de porcentagem dourado flutuando, feixe de luz dourada, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS DAS IMAGENS INTERNAS:
+1. Render 3D em fundo preto com acentos dourados (#F2B705): duas mãos estilizadas segurando juntas uma grande etiqueta de desconto dourada, simbolizando desconto dividido entre vendedor e plataforma, estilo minimalista premium, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista em fundo preto com luz dourada (#F2B705): mesa escura de escritório de fábrica com calculadora, planilha impressa sem texto legível e um produto doméstico genérico sem marca, luz dourada lateral, alto contraste, sem logotipos. Formato 16:9.
+3. Render 3D em fundo preto com acentos dourados (#F2B705): calendário minimalista escuro com alguns dias destacados por pequenos marcadores dourados e caixas de produto genéricas empilhadas ao lado, sem texto legível e sem logotipos. Formato 1:1.
