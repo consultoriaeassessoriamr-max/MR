@@ -1,0 +1,13 @@
+Título: Como calcular margem de contribuição no marketplace: guia da fábrica
+Página: https://mrassessoriaecommerce.com.br/blog/como-calcular-margem-de-contribuicao-marketplace-fabricas.html
+Imagem do Canva: https://www.canva.com/M/MAHfN9vuBVY
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/como-calcular-margem-de-contribuicao-marketplace-fabricas.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de uma calculadora dourada inclinada sobre uma mesa escura, ao lado de uma pilha de moedas douradas e uma caixa de produto genérica sem marca, com um gráfico de barras dourado translúcido subindo ao fundo, feixe de luz dourada lateral, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+Imagens internas:
+1. Render 3D em fundo preto com acentos dourados (#F2B705): balança dourada equilibrando de um lado uma caixa de produto genérica sem marca e do outro uma pilha de moedas, luz de estúdio, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista em fundo preto com luz dourada (#F2B705): mesa de escritório dentro de um galpão de fábrica com notebook aberto mostrando uma planilha genérica desfocada, calculadora e produtos domésticos sem marca, luz dourada lateral, sem texto legível e sem logotipos. Formato 16:9.
+3. Render 3D em fundo preto com acentos dourados (#F2B705): quatro pilhas de caixas genéricas de alturas diferentes organizadas em uma grade de dois por dois, uma delas iluminada em dourado, simbolizando a matriz de mix de produtos, estilo minimalista premium, sem texto legível e sem logotipos. Formato 1:1.
