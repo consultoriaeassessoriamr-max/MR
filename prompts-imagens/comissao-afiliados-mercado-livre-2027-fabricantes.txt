@@ -1,0 +1,13 @@
+Título: Comissão de afiliados do Mercado Livre em 2027: o que muda para a fábrica
+Página: https://mrassessoriaecommerce.com.br/blog/comissao-afiliados-mercado-livre-2027-fabricantes.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHfQ2FyBqw
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/comissao-afiliados-mercado-livre-2027-fabricantes.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA (quadrada):
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de um smartphone em pé sobre uma bancada escura, a tela mostrando um ícone genérico de link e um gráfico de vendas subindo, várias linhas de luz dourada saindo do celular e se conectando a pequenas caixas de produto sem marca e a uma balança dourada equilibrando moedas e uma etiqueta de porcentagem, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS DAS IMAGENS INTERNAS:
+1. Foto realista em fundo preto com luz dourada (#F2B705): mãos segurando um celular que grava na vertical um jogo de potes de cozinha genérico sem marca sobre uma bancada escura, anel de luz dourado ao fundo, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+2. Render 3D em fundo preto com acentos dourados (#F2B705): três colunas douradas de alturas diferentes representando comissões, uma moeda dourada sendo dividida em duas metades entre uma caixa de produto e um celular, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+3. Foto realista em fundo preto com luz dourada (#F2B705): mesa de escritório de fábrica com uma calculadora, um caderno com gráfico de barras desenhado à mão e caixas de produto sem marca desfocadas ao fundo, luz dourada lateral, alto contraste, sem texto legível e sem logotipos. Formato 1:1.
