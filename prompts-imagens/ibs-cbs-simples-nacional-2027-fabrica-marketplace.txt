@@ -1,0 +1,13 @@
+Título: IBS e CBS no Simples Nacional em 2027: DAS ou regime regular para a fábrica?
+Página: https://mrassessoriaecommerce.com.br/blog/ibs-cbs-simples-nacional-2027-fabrica-marketplace.html
+Imagem do Canva: https://www.canva.com/M/MAHfTwFgs2g
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/ibs-cbs-simples-nacional-2027-fabrica-marketplace.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+PROMPT DA CAPA:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de uma balança dourada sobre uma bancada escura, de um lado uma pilha de folhas de guia de imposto genéricas e do outro caixas de papelão de produtos de fábrica sem marca, um caminho de setas douradas se dividindo em dois sentidos no chão, partículas douradas no ar, iluminação de estúdio, alto contraste, sem texto legível, sem logotipos de marcas reais.
+
+PROMPTS INTERNOS:
+1. Render 3D em fundo preto com acentos dourados (#F2B705): uma estrada escura que se divide em dois caminhos iluminados em dourado, um levando a uma única guia de papel e outro a uma pilha de documentos com uma calculadora, estilo minimalista premium, sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista em fundo preto com luz dourada (#F2B705): mesa de escritório de fábrica com notebook mostrando um gráfico de barras genérico, uma calculadora e notas fiscais em branco, caixas de produto sem marca desfocadas ao fundo, alto contraste, sem texto legível e sem logotipos. Formato 16:9.
+3. Render 3D em fundo preto com acentos dourados (#F2B705): duas caixas de produto idênticas sobre pedestais, uma com uma pequena moeda dourada ao lado e outra com uma pilha maior de moedas douradas, representando crédito de imposto, iluminação de estúdio, sem texto legível e sem logotipos. Formato 1:1.
