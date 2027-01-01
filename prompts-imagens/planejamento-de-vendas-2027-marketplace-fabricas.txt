@@ -1,0 +1,13 @@
+Título: Planejamento de vendas 2027: como a fábrica monta a meta no marketplace
+Página: https://mrassessoriaecommerce.com.br/blog/planejamento-de-vendas-2027-marketplace-fabricas.html
+Imagem do Canva: https://www.canva.com/M/MAHfW7C86t4
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/planejamento-de-vendas-2027-marketplace-fabricas.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): uma prancheta 3D com um gráfico de barras ascendente em dourado, ao lado de caixas de produtos empilhadas e um alvo com uma seta cravada no centro, renderização 3D, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+Prompts das imagens internas:
+1. Foto realista e premium: mesa de reunião em escritório de fábrica com uma planilha impressa, calculadora e amostras de produtos, tela de notebook com gráfico de barras em tons dourados, fundo escuro com luz dourada (#F2B705). Sem texto legível e sem logotipos. Formato 16:9.
+2. Render 3D premium: três colunas de caixas de produtos de alturas diferentes representando canais de venda, com uma linha dourada ascendente passando por cima, fundo preto, iluminação dourada (#F2B705), alto contraste. Sem texto legível e sem logotipos. Formato 16:9.
+3. Foto realista e premium: galpão de fábrica com prateleiras de estoque organizadas e um funcionário conferindo caixas com um leitor de código, luz quente dourada (#F2B705) e fundo escuro. Sem texto legível e sem logotipos. Formato 4:5.
