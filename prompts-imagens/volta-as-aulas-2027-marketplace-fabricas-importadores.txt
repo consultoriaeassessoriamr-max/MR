@@ -1,0 +1,13 @@
+Título: Volta às aulas 2027: como a fábrica vende mais no marketplace em janeiro
+Página: https://mrassessoriaecommerce.com.br/blog/volta-as-aulas-2027-marketplace-fabricas-importadores.html
+Imagem gerada no Canva: https://www.canva.com/M/MAHff8zXDZU
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/volta-as-aulas-2027-marketplace-fabricas-importadores.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de um kit de material escolar sem marca saindo de uma caixa de papelão aberta, com estojo, régua, cadernos e cartelas de adesivos, ao lado de uma seta dourada subindo e pequenas partículas douradas no ar, superfície escura refletiva, iluminação de estúdio, alto contraste, sem texto legível, sem logotipos de marcas reais.
+
+Prompts das imagens internas:
+1. Render 3D premium: kit escolar sem marca aberto sobre base preta fosca, com estojo, régua, transferidor, cadernos e adesivos organizados em leque, luz dourada (#F2B705) lateral, fundo preto, alto contraste. Sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista: mesa de estudo infantil com lancheira, garrafa, pote hermético e organizador de lápis sem marca, iluminação dourada (#F2B705) suave sobre fundo escuro, clima premium, alto contraste. Sem texto legível e sem logotipos. Formato 4:3.
+3. Render 3D premium: duas pilhas de moedas douradas lado a lado, uma baixa ao lado de um estojo avulso e outra alta ao lado de um kit escolar completo, sobre superfície preta com luz dourada (#F2B705), representando a margem do kit. Sem texto legível e sem logotipos. Formato 16:9.
