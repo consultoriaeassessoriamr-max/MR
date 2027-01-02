@@ -1,0 +1,13 @@
+Título: Taxas do TikTok Shop em 2027: quanto a fábrica paga e como calcular
+Página: https://mrassessoriaecommerce.com.br/blog/taxas-tiktok-shop-2027-fabricantes-calculo.html
+Imagem do Canva (capa): https://www.canva.com/M/MAHfcw5Upzw
+
+Para trocar a capa, salve a imagem como _fonte/capas-ia/taxas-tiktok-shop-2027-fabricantes-calculo.png no GitHub ou envie para o Claude; ela entra na capa na próxima rodada.
+
+Prompt da capa:
+Imagem quadrada premium para capa de blog, fundo preto com luz dourada (#F2B705): render 3D realista de um smartphone em pé exibindo uma tela abstrata de loja em vídeo, com moedas douradas saindo da tela e caindo em três pequenas pilhas separadas sobre uma superfície escura, ao lado de uma caixa de papelão sem marca, partículas douradas no ar, alto contraste, iluminação de estúdio, sem texto legível, sem logotipos de marcas reais.
+
+Prompts das imagens internas:
+1. Render 3D premium: três colunas de moedas douradas de alturas diferentes sobre base preta fosca, representando comissão, tarifa fixa e taxa de envio, com uma pequena caixa de papelão sem marca ao lado, fundo preto com luz dourada (#F2B705), alto contraste. Sem texto legível e sem logotipos. Formato 16:9.
+2. Foto realista e premium: mãos montando um kit com três unidades de um utensílio doméstico sem marca dentro de uma caixa de papelão sobre bancada escura de fábrica, luz dourada (#F2B705) lateral, alto contraste. Sem texto legível e sem logotipos. Formato 16:9.
+3. Render 3D premium: smartphone deitado sobre mesa escura com tela abstrata de vídeo, ao lado de uma calculadora dourada e uma balança de dois pratos equilibrando moedas e uma caixa de produto, fundo preto com luz dourada (#F2B705). Sem texto legível e sem logotipos. Formato 4:5.
